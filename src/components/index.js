@@ -6,7 +6,7 @@ import Logo from "./logo.jsx";
 import RTE from "./RTE.jsx";
 import Signup from "./Signup.jsx";
 import Login from "./Login.jsx";
-import PostForm from "./Postform/PostForm.jsx";
+import PostForm from "./PostForm/PostForm.jsx";
 import PostCard from "./Postcard.jsx";
 import AuthLayout from "./AuthLayout.jsx"
 import Input from "./Input.jsx"
